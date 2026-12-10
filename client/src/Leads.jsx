@@ -68,14 +68,14 @@ export default function Leads({ onChanged }) {
   };
   const quickStatus = async (l, status) => { await api.updateLead(l.id, { status }); load(); onChanged(); };
   const setF = (k) => (e) => setFilters({ ...filters, [k]: e.target.value });
-  const csvHref = `/api/leads.csv?${new URLSearchParams(Object.entries(filters).filter(([, v]) => v))}`;
+  const csvHref = api.csvHref(filters);
 
   return (
     <>
       <header className="head">
         <h1>Leads</h1>
         <div className="head-actions">
-          <a className="btn ghost" href={csvHref}>Export CSV</a>
+          <a className="btn ghost" href={csvHref} download="leads.csv">Export CSV</a>
           <button className="btn" onClick={() => setEditing({})}>New lead</button>
         </div>
       </header>

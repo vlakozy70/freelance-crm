@@ -20,6 +20,7 @@ export default function Login({ onDone }) {
       <form className="login" onSubmit={submit}>
         <div className="brand dark">Vlad<span>.</span>CRM</div>
         <p className="muted">Private workspace for leads and proposals.</p>
+        {import.meta.env.VITE_DEMO && <p className="muted">Live demo: type any password.</p>}
         <label>Password
           <input type="password" autoFocus value={password} onChange={(e) => setPassword(e.target.value)} />
         </label>

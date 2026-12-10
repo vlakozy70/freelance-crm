@@ -2,6 +2,8 @@
 
 A small CRM I built for my own freelance work: it keeps track of leads from Upwork, Fixly, Zleceniowo, my website chat, Telegram and WhatsApp, their status, follow-up dates and how many Upwork Connects each proposal cost.
 
+**Live demo:** https://vlakozy70.github.io/freelance-crm/ (demo data, saved only in your browser)
+
 **Stack:** React 18 (Vite) · Node.js 22 · Express · SQLite (built-in `node:sqlite`) · Docker
 
 ![Dashboard](docs/dashboard.webp)

@@ -7,6 +7,7 @@ h1{font-size:26px;margin:0}h2{font-size:16px;margin:0 0 14px}
 .shell{display:grid;grid-template-columns:200px 1fr;min-height:100vh}
 .side{background:var(--side);color:#F1EFEA;padding:22px 14px;display:flex;flex-direction:column;gap:6px}
 .brand{font-size:20px;font-weight:700;margin:0 8px 20px}.brand span{color:#F1EFEA;opacity:.6}.brand.dark{color:var(--ink);margin:0 0 6px}.brand.dark span{color:var(--ink)}
+.demo-note{font-size:12px;color:#C9C6BF;margin:-12px 8px 16px;line-height:1.4}
 nav{display:flex;flex-direction:column;gap:4px;flex:1}
 .nav{background:none;border:0;color:#C9C6BF;text-align:left;padding:10px 12px;border-radius:8px;font:inherit;cursor:pointer}
 .nav:hover{background:#20232B;color:#fff}.nav.on{background:#262A33;color:#fff}.nav.out{flex:0;white-space:nowrap}
@@ -46,6 +47,7 @@ label{display:grid;gap:5px;font-size:13px;color:var(--mut)}
 .login-wrap{min-height:100vh;display:grid;place-items:center;padding:16px}
 .login{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;width:100%;max-width:360px;display:grid;gap:14px}
 @media(max-width:800px){
+ .demo-note{display:none}
  .shell{grid-template-columns:1fr}.side{flex-direction:row;align-items:center;padding:10px 12px;overflow:auto}.brand{margin:0 12px 0 0}nav{flex-direction:row;flex:1}
  .main{padding:18px 14px}.cards{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.row,.row.three{grid-template-columns:1fr}
 }

@@ -23,6 +23,7 @@ export default function App() {
     <div className="shell">
       <aside className="side">
         <div className="brand">Vlad<span>.</span>CRM</div>
+        {import.meta.env.VITE_DEMO && <div className="demo-note">Live demo · demo data, saved only in your browser</div>}
         <nav>
           <button className={tab === 'dashboard' ? 'nav on' : 'nav'} onClick={() => setTab('dashboard')}>Dashboard</button>
           <button className={tab === 'leads' ? 'nav on' : 'nav'} onClick={() => setTab('leads')}>Leads</button>
