@@ -1,0 +1,25 @@
+{
+  "name": "freelance-crm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Small CRM for a freelancer: leads from Upwork, Fixly, website chat and more. React + Node.js + SQLite.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test server/test/api.test.js",
+    "seed": "node server/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.11"
+  }
+}
